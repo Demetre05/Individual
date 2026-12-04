@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Gravitas+One&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kumbh+Sans:wght,YOPQ@100..900,300&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+NO:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&family=Sekuya&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=ZCOOL+KuaiLe&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: "Space Mono", monospace;
+    font-weight: bold;
+    color: #5E7A7D;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #C5E4E7;
+}
+
+button, input {
+    border-radius: 5px;
+    border: none;
+}
+
+label {
+    margin-bottom: 6px;
+}
+#stp {
+    margin-bottom: 16px;
+}
+
+input {
+    background-color: #F3F9FA;
+    width: 311px;
+    height: 48px;
+    font-size: 24px;
+    padding-right: 20px;
+    text-align: right;
+}
+
+#splitter {
+    margin: 50px 0 41px 0;
+}
+
+main {
+    width: 100%;
+    border-radius: 25px 25px 0 0;
+    align-items: center;
+    padding: 32px;
+    background-color: white;
+}
+
+main, #input, #output {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+#output {
+    width: 327px;
+    padding: 37px 22px 24px 24px;
+    border-radius: 15px;
+}
+
+#output button {
+    padding: 9px;
+    font-size: larger;
+    border: none;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.sim {
+    width: 13px;
+    height: 16px;
+    position: absolute;
+    top: 47px;
+    left: 20px;
+}
+
+.green-p {
+    color: #26C2AE;
+    font-size: 32px;
+}
+.wt {
+    color: white;
+}
+
+#btns {
+    display: grid;
+    grid-template-areas:
+    "n1 n2"
+    "n3 n4"
+    "n5 n6";
+    gap: 16px;
+}
+
+#per5 {grid-area: n1}
+#per10 {grid-area: n2}
+#per15 {grid-area: n3}
+#per25 {grid-area: n4}
+#per50 {grid-area: n5}
+#custom {grid-area: n6}
+
+#btns button {
+    width: 147px;
+    padding: 6px;
+    font-size: 24px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+}
+
+#output, #btns button {
+    background-color: #00474B;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+}
+
+#reset-btn {
+    background-color: #0D686D;
+    color: #00474B;
+}
+
+#custom {
+    width: 148px;
+}
+
+@media screen and (min-width: 1440px) {
+    main {
+        flex-direction: row;
+        width: fit-content;
+        border-radius: 25px;
+        gap: 48px;
+    }
+
+    #splitter {
+        margin: 163px 0 88px 0;
+    }
+
+    #input {
+        width: 379px;
+    }
+
+    #output {
+        width: 423px;
+        height: 417px;
+        align-items: center;
+        gap: 0;
+    }
+
+    #bill, #amount {
+        width: 100%;
+    }
+
+    #btns {
+        width: 100%;
+        grid-template-areas:
+        "n1 n2 n3"
+        "n4 n5 n6";
+    }
+
+    #btns button {
+        width: 110px;
+    }
+
+    #custom {
+        width: 110px;
+        font-size: large;
+    }
+
+    .green-p {
+        font-size: 48px;
+    }
+
+    #reset-btn {
+        margin-top: 100px;
+    }
+
+    #reset-btn, .stats {
+        width: 333px;
+    }
+
+    .stats {
+        align-items: center;
+        margin-bottom: 25px;
+    }
+}

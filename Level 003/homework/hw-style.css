@@ -1,0 +1,282 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Gravitas+One&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+NO:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&family=Sekuya&family=ZCOOL+KuaiLe&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "IBM Plex Sans", sans-serif;
+    color: #191826;
+    border: none;
+    border-radius: 12px;
+}
+
+body {
+    width: 100%;
+}
+
+#maind {
+    width: 100%;
+}
+
+p {
+    font-weight: 400;
+}
+
+#pattern-1 {
+    display: none;
+}
+
+header h1 {
+    margin: 64px 0 20px 0;
+    font-weight: bold;
+    font-size: 40px;
+    line-height: 48px;
+}
+
+header div {
+    width: 327px;
+    margin: 40px 24px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    height: 600px;
+    background-color: #191826;
+    margin: 166px 0 390px 0;
+}
+
+#mdiv {
+    padding: 48px 36px;
+    position: absolute;
+    top: 380px;
+    z-index: 1;
+    background-color: #FA7453;
+}
+
+#app {
+    position: absolute;
+    top: -98px;
+    z-index: 1;
+    width: 209px;
+    height: 430px;
+}
+
+#pattern-2 {
+    position: absolute;
+    width: 280px;
+    height: 420px;
+}
+
+.melem {
+    color: #FCFAF9;
+}
+
+.p1 {
+    margin: 12px 0 36px 0;
+}
+
+.p2 {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.mb {
+    font-size: 65px;
+}
+
+#btns {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 32px;
+}
+
+.btn1 {
+    background-color: #191826;
+}
+
+#btns button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 61px;
+    padding: 15px;
+    font-weight: bold;
+    gap: 8px;
+}
+
+footer {
+    margin-left: 24px;
+}
+
+footer p {
+    margin: 32px 0 64px 0;
+    width: 327px;
+    line-height: 26px;
+}
+
+#icons {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 80px;
+}
+
+#icons img {
+    border-radius: 0px;
+}
+
+@media screen and (min-width: 768px) {
+    body {
+        width: 100%;
+    }
+
+    p {
+        font-size: large;
+    }
+
+    #pattern-1 {
+        display: inline;
+        width: 267px;
+        height: 400px;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    header h1 {
+        margin: 95px 0 28px 0;
+        width: 520px;
+        font-weight: bold;
+        font-size: 64px;
+        line-height: 64px;
+    }
+
+    header p {
+        width: 514px;
+    }
+
+    main, footer {
+        width: 696px;
+    }
+
+    main {
+        justify-self: center;
+        margin: 250px 0 183px 0;
+    }
+
+    #app {
+        top: -138px;
+        left: 64px;
+        width: 270px;
+        height: 556px;
+    }
+
+    #mdiv {
+        top: 150px;
+        right: 58px;
+        width: 400px;
+        height: 546px;
+    }
+
+    footer {
+        margin-left: 33px;
+    }
+
+    footer p {
+        width: 366px;
+    }
+
+    #icons img {
+        width: 20px;
+        height: 20px;
+    }
+
+    #rest {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+
+@media screen and (min-width: 1440px) {
+    body {
+        width: 100%;
+    }
+
+    p {
+        font-size: larger;
+    }
+
+    #pattern-1, #pattern-2 {
+        width: 312px;
+        height: 468px;
+    }
+
+    #pattern-2 {
+        left: 336px;
+        top: -40px;
+    }
+
+    header {
+        
+        margin-left: 165px;
+    }
+
+    header h1 {
+        margin: 95px 0 28px 0;
+        width: 1015px;
+        font-weight: bold;
+        font-size: 88px;
+        line-height: 88px;
+    }
+
+    header p {
+        width: 825px;
+    }
+
+    main, footer {
+        width: 1110px;
+    }
+
+    main {
+        margin: 321px 0 202px 0;
+    }
+
+    #app {
+        top: -213px;
+        left: 102px;
+        width: 312px;
+        height: 642px;
+    }
+
+    #mdiv {
+        top: 90px;
+        right: 95px;
+        width: 446px;
+        height: 625px;
+    }
+
+    .p1 {
+        line-height: 34px;
+    }
+
+    footer {
+        display: flex;
+        justify-self: center;
+        gap: 138px;
+    }
+
+    #logo {
+        height: 32px;
+    }
+
+    #rest {
+        gap: 359px;
+    }
+}

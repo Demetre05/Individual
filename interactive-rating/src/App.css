@@ -1,0 +1,137 @@
+.wt {
+  color: white;
+}
+
+p {
+  color: rgba(150, 159, 173, 1);
+  font-weight: 400;
+  line-height: 24px;
+  max-width: 280px;
+}
+
+h1 {
+    font-size: 24px;
+}
+
+#nums {
+  display: flex;
+  gap: 18px;
+  margin: 24px 0;
+}
+
+#nums div, #img-div {
+    background-color: rgba(38, 46, 56, 1);
+}
+
+#nums div {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  color: rgba(124, 135, 152, 1);
+  transition: 0.25s;
+}
+
+#nums div:hover {
+    background-color: rgba(252, 118, 20, 1);
+    color: white;
+}
+
+.container {
+    width: 327px;
+    border-radius: 15px;
+    background: linear-gradient(rgba(35, 42, 52, 1), rgba(24, 30, 39, 1));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container1 {
+    padding: 24px 0 32px 0;
+}
+.container2 {
+    padding: 36px 0;
+}
+
+.container2 p {
+    text-align: center;
+}
+
+button {
+    width: 100%;
+    font-size: 14px;
+    padding: 12px;
+    border: none;
+    border-radius: 22.5px;
+    background-color: rgba(252, 118, 20, 1);
+    letter-spacing: 1.87px;
+    transition: 0.25s;
+}
+
+button:hover {
+    background-color: white;
+    color: rgba(252, 118, 20, 1);
+}
+
+#img-div {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#hd1 {
+    margin: 16px 0 10px 0;
+}
+
+#min-container {
+    width: 280px;
+}
+
+#cnt {
+    margin: 24px 0;
+    padding: 5px 12px;
+    background-color: rgba(38, 46, 56, 1);
+    color: rgba(252, 118, 20, 1);
+    border-radius: 22.5px;
+}
+
+#tnk {
+    margin-bottom: 10px;
+}
+
+@media screen and (min-width: 1440px) {
+    .container {
+        width: 412px;
+    }
+
+    .container1 {
+        padding: 32px 0;
+    }
+
+    .container2 {
+        padding: 45px 0;
+    }
+
+    #hd1 {
+        font-size: 28px;
+        margin: 30px 0 7px 0;
+    }
+
+    #cnt {
+        margin: 32px 0;
+    }
+
+    p {
+        font-size: 16px;
+        max-width: 340px;
+    }
+
+    #nums {
+        margin: 24px 0 32px 0;
+    }
+}

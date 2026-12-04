@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Gravitas+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+NO:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&family=Sekuya&family=ZCOOL+KuaiLe&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Barlow", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#div1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1110px;
+    margin-top: 55px;
+}
+
+#div2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1110px;
+    margin-top: 83px;
+}
+
+#div3 {
+    width: 1110px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#div4 {
+    display: flex;
+    gap: 30px;
+    width: 1110px;
+    height: 323px;
+    margin-top: 168px;
+}
+
+#div1 img {
+    width: 40px;
+    height: 40px;
+}
+
+#div1 button {
+    width: 175px;
+    height: 58px;
+    border-radius: 8px;
+    border: none;
+    background-color: #E8EFF2;
+    font-size: 16px;
+    font-weight: bold;
+    color: #162542;
+}
+
+#info {
+    width: 445px;
+    height: 312px;
+}
+
+#info h1 {
+    font-size: 56px;
+    font-weight: 900;
+    color: #162542;
+}
+
+#bnt1 {
+    width: 175px;
+    height: 58px;
+    font-size: 16px;
+    background-color: #F16718;
+    border-radius: 8px;
+    border: none;
+    color: white;
+}
+
+#div2 p {
+    font-weight: bold;
+}
+
+#info div {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+#info h1 {
+    margin-bottom: 24px;
+}
+
+#par {
+    color: #7B8BAD;
+    font-size: large;
+    font-weight: 500;
+}
+
+#div2 img {
+    width: 540px;
+    height: 480px;
+    border-radius: 20px;
+}
+
+#img1, #img2 {
+    border-radius: 20px;
+}
+
+#img1 {
+    width: 255px;
+}
+
+#img2 {
+    width: 445px;
+}
+
+#imgs-div {
+    display: flex;
+    gap: 30px;
+}
+
+#info-div {
+    display: flex;
+    flex-direction: column;
+    gap: 27px;
+    width: 255px;
+    height: 265px;
+}
+
+#info-div h1 {
+    height: 108px;
+    color: #162542;
+}
+
+#info-div p {
+    height: 130px;
+    color: #7B8BAD;
+}
+
+#div4 h1 {
+    margin: 48px 0 24px 0;
+    color: #162542;
+}
+
+.div4-img {
+    background-color: #F16718;
+    border-radius: 16px;
+    width: 65px;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#div4 p {
+    color: #7B8BAD;
+    font-weight: 500;
+}
+
+#last-p {
+    font-weight: bold;
+    color: #7B8BAD;
+    margin: 128px 0 39px 0;
+}

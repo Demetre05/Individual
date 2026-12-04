@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./cw-style.css">
+</head>
+<body>
+    <img id="splitter" src="./images/logo.svg">
+    <main>
+        <div id="input">
+            <form>
+                <label for="bill">Bill</label>
+                <input type="number" id="bill" placeholder="0" required>
+                <img class="sim" src="./images/icon-dollar.svg">
+            </form>
+            <div>
+                <p id="stp">Select Tip %</p>
+                <div id="btns">
+                    <button id="per5">5%</button>
+                    <button id="per10">10%</button>
+                    <button id="per15">15%</button>
+                    <button id="per25">25%</button>
+                    <button id="per50">50%</button>
+                    <input type="number" id="custom" placeholder="Custom">
+                </div>
+            </div>
+            <form>
+                <label for="amount">Number of People</label>
+                <input type="number" id="amount" placeholder="0" required>
+                <img class="sim" src="./images/icon-person.svg">
+            </form>
+        </div>
+        <div id="output">
+            <div class="stats">
+                <div>
+                    <p class="wt">Tip Amount</p>
+                    <p>/ person</p>
+                </div>
+                <p id="amount-stats" class="green-p">$0.00</p>
+            </div>
+            <div class="stats">
+                <div>
+                    <p class="wt">Total</p>
+                    <p>/ person</p>
+                </div>
+                <p id="total-stats" class="green-p">$0.00</p>
+            </div>
+            <button id="reset-btn">RESET</button>
+        </div>
+    </main>
+
+    <script src="./cw-script.js"></script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Gravitas+One&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kumbh+Sans:wght,YOPQ@100..900,300&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+NO:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&family=Sekuya&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=ZCOOL+KuaiLe&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "League Spartan", sans-serif;
+    font-weight: bold;
+    color: white;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #3A4663;
+}
+
+main {
+    width: 327px;
+    display: flex;
+    flex-direction: column;
+}
+
+#sec1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+#theme {
+    width: 110px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+#theme p {
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+#theme-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#theme-div1 {
+    display: flex;
+    gap: 14px;
+}
+
+#theme-div2 {
+    display: flex;
+    align-items: center;
+    padding-left: 5px;
+    width: 45px;
+    height: 26px;
+    background-color: #242D44;
+    border-radius: 13px;
+}
+
+#theme-div2 div {
+    width: 16px;
+    height: 16px;
+    background-color: #D03F2F;
+    border-radius: 50%;
+    transition: 0.1s;
+}
+
+#sec2, #sec3 {
+    border-radius: 10px;
+}
+
+#sec2 {
+    width: 100%;
+    height: 88px;
+    margin: 32px 0 24px 0;
+    padding-right: 24px;
+    font-size: 40px;
+    background-color: #181F33;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+#sec3 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 13px;
+    padding: 24px;
+    background-color: #242D44;
+}
+
+#sec3 div {
+    border-radius: 5px;
+}
+
+.calc-btn, .del {
+    width: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calc-btn {
+    height: 64px;
+    font-size: 32px;
+    color: #434A59;
+    background-color: #EAE3DC;
+    box-shadow: 0 4px 0 0 #B3A497;
+}
+
+.blue {
+    color: white;
+    background-color: #647198;
+    box-shadow: 0 4px 0 0 #414E73;
+    font-size: larger;
+}
+
+.orange {
+    background-color: #D03F2F;
+    box-shadow: 0 4px 0 0 #93261A;
+}
+
+.big-btn {
+    width: 133px;
+    height: 64px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+}
+
+@media screen and (min-width: 1440px) {
+    main {
+        width: 540px;
+    }
+
+    .calc-btn {
+        width: 101px;
+    }
+
+    #sec3 {
+        gap: 24px;
+    }
+
+    .big-btn {
+        width: 227px;
+    }
+
+    .del {
+        width: 101px;
+    }
+
+    #sec2 {
+        font-size: 56px;
+    }
+
+    .blue, .orange {
+        font-size: 28px;
+    }
+}
