@@ -1,0 +1,131 @@
+#imgs {
+  height: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+#dsp1 {
+  display: none;
+}
+
+input,
+#todos,
+#mng-info,
+#dsp2 {
+  width: 100%;
+}
+
+input,
+#dsp2 {
+  border: none;
+  border-radius: 5px;
+}
+
+input {
+  margin: 40px 0 16px 0;
+  padding: 18px 50px;
+}
+
+#dsp2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 80px;
+  height: 48px;
+  margin: 16px 0 40px 0;
+}
+
+#lp {
+  text-align: center;
+}
+
+.i1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 20px;
+  height: 20px;
+  margin-right: 12px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(148, 149, 165, 1);
+  background-color: white;
+}
+
+#btn {
+  position: absolute;
+  left: 20px;
+  top: 75px;
+}
+
+.todo {
+  display: flex;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid rgba(227, 228, 241, 1);
+  background-color: white;
+  color: rgba(73, 76, 107, 1);
+}
+
+#tnm {
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+#tnm, #dsp2 {
+  box-shadow: 0px 35px 50px -15px rgba(194, 195, 214, 0.5);
+}
+
+.t-cont {
+    width: 243px;
+}
+
+.i2 {
+    width: 12px;
+    height: 12px;
+}
+
+#mng-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 50px;
+  padding: 20px;
+}
+
+#mng-info, #dsp2, #lp {
+  color: rgba(148, 149, 165, 1);
+}
+
+@media screen and (min-width: 1440px) {
+  body {
+    background: url("../public/bg-desktop-light.jpg") no-repeat;
+    background-position-x: center;
+    background-size: contain;
+    padding-top: 70px;
+  }
+
+  #root {
+    width: 540px;
+  }
+
+  #dsp2 {
+    display: none;
+  }
+
+  #dsp1 {
+    display: flex;
+    gap: 18px;
+  }
+
+  #lp {
+    margin-top: 50px;
+  }
+
+  input, .todo {
+    font-size: large;
+  }
+
+  .t-cont {
+    width: 450px;
+  }
+}

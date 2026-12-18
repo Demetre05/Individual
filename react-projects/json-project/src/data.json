@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Nika",
+    "surname": "Nishnianidze",
+    "Role": "Mentor",
+    "age": 21
+  },
+  {
+    "id": 2,
+    "name": "xvicha",
+    "surname": "kvaratskhelia",
+    "Role": "Footballer",
+    "age": 25
+  },
+  {
+    "id": 3,
+    "name": "luka",
+    "surname": "kvaratskhelia",
+    "Role": "Footballer",
+    "age": 25
+  },
+  {
+    "id": 4,
+    "name": "giorgi",
+    "surname": "kvaratskhelia",
+    "Role": "Footballer",
+    "age": 25
+  }
+]
