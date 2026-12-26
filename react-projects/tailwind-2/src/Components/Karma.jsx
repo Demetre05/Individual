@@ -1,0 +1,9 @@
+export default function Karma() {
+  return (
+    <div className="w-[311px] h-[222px] flex flex-col justify-center items-center border-t-[3.55px] border-solid border-[rgba(252,174,74,1)] rounded-[8px] shadow-[0_15px_30px_-11px_rgba(131,166,210,0.5)] xl:w-[350px] xl:h-[250px] xl:border-t-[4px]">
+        <h1 className="bld text-[20px] w-[254px] xl:w-[286px] xl:mb-[6px]">Karma</h1>
+        <p className="lgt text-[13px] w-[254px] xl:w-[286px] xl:leading-[23px]">Regularly evaluates our talent to ensure quality</p>
+        <img src="icon-karma.svg" className="flex self-end mr-[28px] mt-[33px] xl:mr-[32px] xl:mt-[40px]"/>
+    </div>
+  )
+}
